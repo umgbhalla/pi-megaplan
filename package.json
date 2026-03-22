@@ -1,0 +1,34 @@
+{
+  "name": "@umgbhalla/pi-megaplan",
+  "version": "0.1.0",
+  "description": "Structured AI planning with cross-model critique — megaplan as a pi extension",
+  "keywords": ["pi-package", "pi-extension", "megaplan", "planning", "orchestration"],
+  "license": "MIT",
+  "author": "umgbhalla",
+  "type": "module",
+  "homepage": "https://github.com/umgbhalla/pi-megaplan#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/umgbhalla/pi-megaplan"
+  },
+  "files": [
+    "extensions",
+    "skills",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
